@@ -12,7 +12,7 @@ Medium knowledge of shader languages, C#, and Unity
 
 ## Technologies
 - Unity
-- OpenGL - HLSL
+- OpenGL
 
 ## Milestones
 - Run shader in Unity
