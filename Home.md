@@ -24,6 +24,14 @@ Medium knowledge of shader languages, C#, and Unity
 - Adding more primitive variants
 - Maybe try more complex shapes
 
+## Responsibilities
+- David 
+  - Unity
+- Monika
+  - Writing shaders
+  - Implement mathematical primitives definition
+  - Enhance distance function, including smoothing
+
 ## References
 - [Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)
 - [Distance functions](https://iquilezles.org/articles/distfunctions/)
