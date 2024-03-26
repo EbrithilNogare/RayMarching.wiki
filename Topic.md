@@ -26,8 +26,8 @@ Medium knowledge of shader languages, C#, and Unity
 
 ## Responsibilities
 - David 
-  - Unity
-  - Coffee brewer
+  - Unity GPU pipelines
+  - Data transmission between CPU and GPU
 - Monika
   - Writing shaders
   - Implement mathematical primitives definition
