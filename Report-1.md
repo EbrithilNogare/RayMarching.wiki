@@ -18,6 +18,6 @@ Using only syntax both GLSL and HLSL support.
   - phong reflections
   - ? shadows
 - Smoothstep
-- Camera support and spheres movement, so it is not that boring 
+- Maybe spheres movement, so it is not that boring 
 - Support cubes
 - Support depth buffer write, so it can be in any scene as a valid render pass
