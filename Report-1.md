@@ -2,6 +2,7 @@
 
 #### Spheres with Ray marching
 We created HLSL Ray marching shader that can real time display spheres.  
+Smooth step that is also lerping the color.
 
 #### WebGL build
 Using texture as the buffer for position and color.  
@@ -17,7 +18,6 @@ Using only syntax both GLSL and HLSL support.
 - Compute normals and use them for lightning
   - phong reflections
   - ? shadows
-- Smoothstep
 - Maybe spheres movement, so it is not that boring 
 - Support cubes
 - Support depth buffer write, so it can be in any scene as a valid render pass
