@@ -39,3 +39,4 @@ Medium knowledge of shader languages, C#, and Unity
 - [The Raymarching Algorithm](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
 - [Wikipedia](https://en.wikipedia.org/wiki/Ray_marching)
 - [Distance function for advanced shapes](http://blog.hvidtfeldts.net/index.php/2011/09/distance-estimated-3d-fractals-v-the-mandelbulb-different-de-approximations/)
+- [Depth conversion for z-buffer](https://stackoverflow.com/questions/6451721/writing-the-correct-value-in-the-depth-buffer-when-using-ray-casting)
